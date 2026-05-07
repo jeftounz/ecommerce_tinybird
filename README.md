@@ -1,4 +1,4 @@
-# eCommerce Real-Time Analytics - Tinybird Technical Test
+# eCommerce Real-Time Analytics 
 
 Este repositorio contiene la solución a la prueba técnica para el rol de **Desarrollador Python con enfoque en Tinybird**. La solución implementa un pipeline de procesamiento de eventos de e-commerce en tiempo real, validación de datos y cálculo de métricas analíticas avanzadas utilizando el **Tinybird Python SDK (Forward)**.
 
