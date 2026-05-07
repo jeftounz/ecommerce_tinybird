@@ -1,0 +1,6 @@
+{
+  "dev_mode": "cloud",
+  "include": [
+    "src/tinybird/tinybird_resources.py"
+  ]
+}
